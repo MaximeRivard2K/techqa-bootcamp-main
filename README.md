@@ -1,4 +1,4 @@
-# PixelVault Test Repository
+# PixelVault Test Feature Branch
 
 PixelVault is a fictional online video game shop, built as a system under test for SDET training. It has a React
 frontend and six ASP.NET Core services. Each service uses controller → service → repository layering, and the
